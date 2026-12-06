@@ -38,3 +38,6 @@ out/
 
 ### SQLite 数据库文件（springboot-shiro 等模块的本地库） ###
 *.db
+
+### Spring AI 向量缓存（springboot-ai-rag 首启生成，重启重灌） ###
+vectorstore.json
