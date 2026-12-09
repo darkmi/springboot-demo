@@ -41,3 +41,6 @@ out/
 
 ### Spring AI 向量缓存（springboot-ai-rag 首启生成，重启重灌） ###
 vectorstore.json
+
+### Spring Shell 交互历史（springboot-spring-shell 按启动目录生成） ###
+*.log
